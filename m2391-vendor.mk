@@ -12,7 +12,6 @@ PRODUCT_COPY_FILES += \
     vendor/meizu/m2391/proprietary/vendor/bin/init.kernel.post_boot-kalama.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.kernel.post_boot-kalama.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/init.kernel.post_boot-kalama_3_2_1.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.kernel.post_boot-kalama_3_2_1.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/init.kernel.post_boot-kalama_3_4_0.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.kernel.post_boot-kalama_3_4_0.sh \
-    vendor/meizu/m2391/proprietary/vendor/bin/init.kernel.post_boot-kalama_default_3_4_1.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.kernel.post_boot-kalama_default_3_4_1.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/init.kernel.post_boot.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.kernel.post_boot.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/init.mdm.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.mdm.sh \
     vendor/meizu/m2391/proprietary/vendor/bin/init.media.videofilter.sh:$(TARGET_COPY_OUT_VENDOR)/bin/init.media.videofilter.sh \
