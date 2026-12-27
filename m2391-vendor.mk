@@ -669,7 +669,6 @@ PRODUCT_PACKAGES += \
     libipebpsstriping480 \
     libisphwsetting \
     libjpege \
-    liblmthermallistner \
     libmctfengine_stub \
     libmemutils \
     libmfGhostDetection \
@@ -684,8 +683,6 @@ PRODUCT_PACKAGES += \
     libmzfactory \
     libopestriping \
     libqc2audio_hwaudiocodec \
-    libqcodec2_filterbase \
-    libqcrilNr \
     libqcrilNrSocketModule \
     libqcrilNrVoiceModule \
     libqdcm-algo \
@@ -718,24 +715,18 @@ PRODUCT_PACKAGES += \
     libsn100u_fw \
     libsnapdragoncolor-manager \
     libsnapdragoncolor-qdcm \
-    libsnsapi \
     libstagefright_soft_ffmpegadec \
     libstagefright_soft_ffmpegvdec \
     libswregistrationalgo \
     libtestutils \
     libtfestriping \
-    libthermalclient \
     libtinyxml2_1 \
     libtriplecam_optical_zoom_control \
     libtriplecam_video_optical_zoom \
     libubifocus \
     libvideoml \
     libvmfilexfer \
-    libwvaidl \
     nfc_nci.nqx.default.hw \
-    qcrilNrQmiModule \
-    qcrilNr_aidl_IRadioConfig \
-    qcrilNr_aidl_IRadioNetwork \
     sensors.ssc \
     uwb_uci.helios.nxp4mz \
     vendor.meizu.sensor_aux_m2391@1.0-default-impl \
